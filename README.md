@@ -270,6 +270,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Rewardful](https://www.getrewardful.com) - Instant Affiliate & Referral Programs for Stripe
 - [Screenzy](https://screenzy.io) - Screenshot beautifier
 - [Ship](https://producthunt.com/ship) - A toolkit to ship awesome products, by Product Hunt ⛵️
+- [Sofia](https://www.sofia-post.com/en) - Draft social posts from photos in WhatsApp and schedule them after review.
 - [TinySnap](https://tinysnap.app) - A browser extension to capture screen and beautify screenshots
 - [TinyTools](https://tinytools-smoky.vercel.app/) - Free single-purpose marketing utilities (no signup, browser-based): OG image generator, SEO meta tag generator, AI robots.txt generator, AI content disclosure generator (EU AI Act compliant), favicon generator, color palette generator, and a domain name generator. Open source.
 
